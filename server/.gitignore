@@ -1,0 +1,58 @@
+# ---- Node Modules ----
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# ---- Build / Production ----
+build/
+dist/
+client/build/
+client/dist/
+
+# ---- Logs ----
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ---- Environment Variables ----
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+
+# ---- Cache ----
+.cache/
+client/.cache/
+server/.cache/
+
+# ---- Temporary Files ----
+*.tmp
+*.temp
+*.swp
+*.swo
+*.DS_Store
+
+# ---- IDE / Editor Files ----
+.vscode/
+.idea/
+*.iml
+
+# ---- Coverage ----
+coverage/
+
+# ---- Mongoose / Misc ----
+dump.rdb
+*.pid
+*.seed
+*.bak
+
+# ---- Build Tools ----
+webpack-stats.json
+npm-debug.log
+
+# ---- OS Files ----
+Thumbs.db
+.DS_Store
